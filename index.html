@@ -1,288 +1,232 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GNT Creations</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
-
-body{
-font-family:'Inter',sans-serif;
-background:linear-gradient(135deg,#0f172a,#1e293b);
-color:white;
-line-height:1.7;
-}
-
-.container{
-width:90%;
-max-width:1200px;
-margin:auto;
-}
-
-header{
-padding:30px 0;
-}
-
-.logo{
-font-size:30px;
-font-weight:700;
-}
-
-.hero{
-padding:100px 0;
-text-align:center;
-}
-
-.hero h1{
-font-size:64px;
-margin-bottom:20px;
-}
-
-.hero p{
-max-width:800px;
-margin:auto;
-font-size:22px;
-color:#cbd5e1;
-}
-
-.button{
-display:inline-block;
-margin-top:40px;
-padding:16px 32px;
-background:#2563eb;
-color:white;
-text-decoration:none;
-border-radius:12px;
-font-weight:600;
-}
-
-.section{
-padding:80px 0;
-}
-
-.section-title{
-font-size:40px;
-text-align:center;
-margin-bottom:50px;
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:25px;
-}
-
-.card{
-background:rgba(255,255,255,.08);
-backdrop-filter:blur(10px);
-padding:35px;
-border-radius:20px;
-}
-
-.card h3{
-margin-bottom:15px;
-}
-
-.card p{
-color:#cbd5e1;
-}
-
-.white-section{
-background:white;
-color:#1e293b;
-padding:60px;
-border-radius:30px;
-}
-
-footer{
-padding:50px 0;
-text-align:center;
-color:#94a3b8;
-}
-
-@media(max-width:768px){
-
-.hero h1{
-font-size:42px;
-}
-
-.hero p{
-font-size:18px;
-}
-
-}
-
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GNT Creations | Home of PUREjoy®</title>
+  <meta name="description" content="GNT Creations develops innovative products and internal software solutions for e-commerce operations. Home of PUREjoy®, our educational toys and children's products brand.">
+  <meta name="theme-color" content="#1C3144">
+  <link rel="canonical" href="https://gopinath29.github.io/gnt-creations-website/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#main">
+        <img class="brand-mark" src="favicon.svg" width="40" height="40" alt="">
+        <span class="brand-text">
+          <span class="brand-name">GNT Creations</span>
+          <span class="brand-tag">Home of PUREjoy®</span>
+        </span>
+      </a>
 
-<div class="container">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+      </button>
 
-<div class="logo">
-GNT Creations
-</div>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#brand">PUREjoy®</a>
+        <a href="#operations">Operations</a>
+        <a href="#privacy">Privacy</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-</div>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">GNT Creations</p>
+          <h1 id="hero-title">E-Commerce Intelligence &amp; Consumer Brands</h1>
+          <p class="hero-lead">Building innovative products and technology solutions for modern e-commerce businesses.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:gntcreationshq@gmail.com">Contact Us</a>
+            <a class="btn btn-secondary" href="#brand">Explore PUREjoy®</a>
+          </div>
+        </div>
 
-</header>
+        <aside class="hero-panel" aria-label="Company overview">
+          <h2>Two parts of the same company</h2>
+          <div class="pillar">
+            <p class="pillar-label">Consumer brand</p>
+            <p>PUREjoy® creates educational toys and children's products for families, available on Amazon India.</p>
+          </div>
+          <div class="pillar">
+            <p class="pillar-label">Internal platform</p>
+            <p>Analytics and automation for our own Amazon seller operations, including advertising, inventory, and profitability.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
 
-<section class="hero">
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">About GNT Creations</h2>
+        </div>
+        <div class="about-grid">
+          <div class="prose">
+            <p>GNT Creations develops innovative products and internal software solutions to improve e-commerce operations through automation, analytics, and business intelligence.</p>
+            <p>GNT Creations develops internal analytics and automation solutions for e-commerce operations. The platform integrates Amazon Ads API and Selling Partner API to provide campaign management, reporting, inventory insights, profitability analysis, and advertising optimization for our own Amazon seller account.</p>
+          </div>
+          <aside class="note-card">
+            <h3>What we do</h3>
+            <ul>
+              <li>Build and operate the PUREjoy® consumer brand</li>
+              <li>Develop internal software for e-commerce operations</li>
+              <li>Use analytics and automation to support day-to-day selling decisions</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-<div class="container">
+    <section class="section brand-section" id="brand" aria-labelledby="brand-title">
+      <div class="wrap brand-layout">
+        <div class="brand-art" aria-hidden="true">
+          <svg viewBox="0 0 420 300" role="img">
+            <rect x="18" y="28" width="384" height="244" rx="28" fill="#FFFDF9" stroke="#E2D8C8"/>
+            <rect x="48" y="62" width="150" height="176" rx="18" fill="#F3E0D2"/>
+            <path d="M78 148c18 42 72 42 90 0" fill="none" stroke="#C4622D" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="96" cy="108" r="10" fill="#1C3144"/>
+            <circle cx="150" cy="108" r="10" fill="#1C3144"/>
+            <rect x="222" y="70" width="148" height="28" rx="8" fill="#1C3144"/>
+            <rect x="222" y="114" width="112" height="16" rx="8" fill="#E2D8C8"/>
+            <rect x="222" y="144" width="132" height="16" rx="8" fill="#E2D8C8"/>
+            <rect x="222" y="174" width="96" height="16" rx="8" fill="#E2D8C8"/>
+            <circle cx="338" cy="214" r="22" fill="#C4622D"/>
+            <path d="M328 214h20M338 204v20" stroke="#FFFDF9" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <p class="section-kicker">Our brand</p>
+          <h2 id="brand-title">PUREjoy®</h2>
+          <p class="lead">PUREjoy® is our consumer brand focused on educational toys and children's products, delivering fun, creativity, and quality experiences for families.</p>
+          <div class="brand-points">
+            <article class="brand-point">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V7l8-4 8 4v12l-8 4-8-4z"/><path d="M12 3v20M4 7l8 4 8-4"/></svg>
+              </span>
+              <div>
+                <h3>Learning through play</h3>
+                <p>Educational toys and children's products designed around curiosity, creativity, and family play.</p>
+              </div>
+            </article>
+            <article class="brand-point">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v10H4z"/><path d="M8 17v3h8v-3"/><path d="M9 11h6"/></svg>
+              </span>
+              <div>
+                <h3>Available on Amazon India</h3>
+                <p>PUREjoy® is our kids' learning-toy brand on Amazon India.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<h1>
-E-Commerce Intelligence & Consumer Brands
-</h1>
+    <section class="section" id="operations" aria-labelledby="ops-title">
+      <div class="wrap">
+        <div class="section-head ops-intro">
+          <p class="section-kicker">Operations &amp; technology</p>
+          <h2 id="ops-title">Internal analytics and automation</h2>
+          <p>The platform is built for internal use. It supports campaign management, reporting, inventory insights, profitability analysis, and advertising optimization for our own Amazon seller account.</p>
+        </div>
 
-<p>
-Building innovative products and technology solutions for modern e-commerce businesses.
-</p>
+        <p class="notice">GNT Creations develops internal analytics and automation solutions for e-commerce operations. The platform integrates Amazon Ads API and Selling Partner API to provide campaign management, reporting, inventory insights, profitability analysis, and advertising optimization for our own Amazon seller account.</p>
 
-<a class="button" href="mailto:gntcreationshq@gmail.com">
-Contact Us
-</a>
+        <div class="cap-grid">
+          <article class="cap-card">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15v-4"/><path d="M12 15V8"/><path d="M16 15v-6"/></svg>
+            </div>
+            <h3>Advertising Analytics</h3>
+            <p>Campaign reporting and performance insights.</p>
+          </article>
+          <article class="cap-card">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10v4h3l6 4V6L7 10H4z"/><path d="M17 9.5a4 4 0 0 1 0 5"/></svg>
+            </div>
+            <h3>Campaign Management</h3>
+            <p>Automated optimization and advertising workflows.</p>
+          </article>
+          <article class="cap-card">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8l9-4 9 4-9 4-9-4z"/><path d="M3 8v8l9 4 9-4V8"/><path d="M12 12v8"/></svg>
+            </div>
+            <h3>Inventory Planning</h3>
+            <p>Stock forecasting and replenishment analysis.</p>
+          </article>
+          <article class="cap-card">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5c.6-1 4.4-1 5 0s-1.2 2-2.5 2-3.1.8-2.5 2 4.4 1 5 0"/></svg>
+            </div>
+            <h3>Profitability Analysis</h3>
+            <p>SKU-level profit and loss tracking.</p>
+          </article>
+          <article class="cap-card">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 7H4v4"/><path d="M4 11a8 8 0 1 0 2-6"/></svg>
+            </div>
+            <h3>Returns &amp; Refurbishment Tracking</h3>
+            <p>Monitor replacements and recovered inventory.</p>
+          </article>
+          <article class="cap-card">
+            <div class="cap-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 14l3-3 2 2 3-4"/></svg>
+            </div>
+            <h3>Business Intelligence</h3>
+            <p>Data-driven reporting and operational insights.</p>
+          </article>
+        </div>
 
-</div>
+        <div class="privacy-panel" id="privacy">
+          <div class="privacy-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <div>
+            <h3>Privacy Policy</h3>
+            <p>We respect user privacy and implement safeguards to protect information used in analytics and reporting services. Information is never sold to third parties.</p>
+            <p>This platform is used internally for our own Amazon seller account. Details are available on the <a href="privacy.html">privacy page</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</section>
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-card">
+          <div>
+            <p class="section-kicker">Contact</p>
+            <h2 id="contact-title">Get in touch</h2>
+            <p>For questions about GNT Creations, PUREjoy®, or our internal e-commerce operations platform, email us directly.</p>
+          </div>
+          <div class="contact-email">
+            <span>Email</span>
+            <a href="mailto:gntcreationshq@gmail.com">gntcreationshq@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<section class="section">
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 GNT Creations | Home of PUREjoy®</p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="mailto:gntcreationshq@gmail.com">gntcreationshq@gmail.com</a></p>
+    </div>
+  </footer>
 
-<div class="container">
-
-<h2 class="section-title">
-Our Solutions
-</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>📊 Advertising Analytics</h3>
-<p>
-Campaign reporting and performance insights.
-</p>
-</div>
-
-<div class="card">
-<h3>📈 Campaign Management</h3>
-<p>
-Automated optimization and advertising workflows.
-</p>
-</div>
-
-<div class="card">
-<h3>📦 Inventory Planning</h3>
-<p>
-Stock forecasting and replenishment analysis.
-</p>
-</div>
-
-<div class="card">
-<h3>💰 Profitability Analysis</h3>
-<p>
-SKU-level profit and loss tracking.
-</p>
-</div>
-
-<div class="card">
-<h3>↩️ Returns & Refurbishment Tracking</h3>
-<p>
-Monitor replacements and recovered inventory.
-</p>
-</div>
-
-<div class="card">
-<h3>🤖 Business Intelligence</h3>
-<p>
-Data-driven reporting and operational insights.
-</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="section">
-
-<div class="container">
-
-<div class="white-section">
-
-<h2>
-PUREjoy®
-</h2>
-
-<br>
-
-<p>
-PUREjoy® is our consumer brand focused on educational toys and children's products, delivering fun, creativity, and quality experiences for families.
-</p>
-
-<br><br>
-
-<h2>
-About GNT Creations
-</h2>
-
-<br>
-
-<p>
-GNT Creations develops innovative products and internal software solutions to improve e-commerce operations through automation, analytics, and business intelligence.
-</p>
-
-<br><br>
-
-<h2>
-Privacy Policy
-</h2>
-
-<br>
-
-<p>
-We respect user privacy and implement safeguards to protect information used in analytics and reporting services. Information is never sold to third parties.
-</p>
-
-<br><br>
-
-<h2>
-Contact
-</h2>
-
-<br>
-
-<p>
-📧 gntcreationshq@gmail.com
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<footer>
-
-© 2026 GNT Creations | Home of PUREjoy®
-
-</footer>
-
+  <script src="script.js"></script>
 </body>
 </html>
